@@ -9,3 +9,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-cheat-meal
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-cheat-meal
+```
